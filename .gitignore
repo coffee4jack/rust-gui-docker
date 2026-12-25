@@ -1,4 +1,7 @@
+# Rust/Cargo build artifacts
 /dist/
 /target/
-*.exe
+/build/
+
+# Windows debug symbols
 *.pdb
